@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Aegis Secure Networks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <h1 class="logo">AEGIS <span>SECURE NETWORKS</span></h1>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="checkout.html">Pricing & Audits</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#" class="btn-portal">App Login (Client Portal)</a></li>
+        </ul>
+    </nav>
+
+    <!-- CHECKOUT SECTION -->
+    <section class="page-content">
+        <h2>Secure Your Infrastructure</h2>
+        <p>Pay your initial deposit below to schedule your External Vulnerability Audit.</p>
+
+        <div class="checkout-card">
+            <h3>External Vulnerability Audit (Deposit)</h3>
+            <p class="price">$250.00 AUD</p>
+            <ul>
+                <li>✔ Deep-scan of external IP addresses</li>
+                <li>✔ Firewall configuration check</li>
+                <li>✔ Detailed Digital Forensics Report</li>
+            </ul>
+            <br>
+            
+            <!-- PAYPAL SANDBOX BUTTON -->
+            <form action="https://www.sandbox.paypal.com/cgi-bin/webscr" method="post" target="_top">
+                <input type="hidden" name="cmd" value="_xclick">
+                <input type="hidden" name="business" value="billing@aegis-secure.com">
+                <input type="hidden" name="item_name" value="Network Vulnerability Audit Deposit">
+                <input type="hidden" name="amount" value="250.00">
+                <input type="hidden" name="currency_code" value="AUD">
+                <button type="submit" class="btn-primary" style="width: 100%; background-color: #f59e0b;">Pay with PayPal (Sandbox)</button>
+            </form>
+            
+        </div>
+    </section>
+
+    <!-- MANDATORY FOOTER -->
+    <footer class="footer">
+        <p><strong>AEGIS SECURE NETWORKS</strong> | ABN: 46 159 872 720</p>
+        <p class="disclaimer"><em>Disclaimer: This website is for a class assignment project and not for commercial purpose.</em></p>
+    </footer>
+
+</body>
+</html>
